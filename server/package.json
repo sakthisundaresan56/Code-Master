@@ -1,0 +1,19 @@
+{
+  "name": "@assessment/server",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "dev:execution": "node --watch src/execution-runner.js",
+    "start:execution": "node src/execution-runner.js",
+    "test:execution": "node --test execution/runner.test.js",
+    "test:code-runner": "node --test src/code-runner.test.js",
+    "test:ai-assist": "node --test src/assistant.test.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "fflate": "^0.8.3"
+  }
+}
